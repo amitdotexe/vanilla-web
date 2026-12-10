@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A collection of web development projects and experiments by Amit Mallick." />
+
+    <title>My Portfolio | Amit Mallick</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101114;
+            color: #f5f5f5;
+            min-height: 100vh;
+            padding: 70px 8%;
+        }
+
+        header {
+            max-width: 850px;
+            margin-bottom: 55px;
+        }
+
+        header h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            margin-bottom: 15px;
+            letter-spacing: -2px;
+        }
+
+        header p {
+            color: #999;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        .section-heading {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+        }
+
+        /* Pinterest-style masonry layout */
+        .projects {
+            columns: 3 260px;
+            column-gap: 20px;
+        }
+
+        .project {
+            display: inline-block;
+            width: 100%;
+            break-inside: avoid;
+            margin-bottom: 20px;
+            padding: 28px;
+            background: #191b20;
+            border: 1px solid #303239;
+            border-radius: 14px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.25s ease,
+                        background 0.25s ease,
+                        border-color 0.25s ease;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+            border-color: #888;
+            background: #202228;
+        }
+
+        /* Featured projects */
+        .project.featured {
+            padding: 38px 28px;
+            background: #20232a;
+            border-color: #484b55;
+        }
+
+        .project.featured h3 {
+            font-size: 1.5rem;
+        }
+
+        .project-number {
+            display: block;
+            color: #888;
+            font-size: 0.8rem;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+
+        .project h3 {
+            font-size: 1.15rem;
+            margin-bottom: 12px;
+        }
+
+        .project p {
+            color: #999;
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+
+        .arrow {
+            display: block;
+            text-align: right;
+            color: #aaa;
+            font-size: 1.3rem;
+            margin-top: 20px;
+        }
+
+        footer {
+            margin-top: 65px;
+            padding-top: 25px;
+            border-top: 1px solid #303239;
+            color: #777;
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: #ddd;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 45px 6%;
+            }
+
+            header {
+                margin-bottom: 40px;
+            }
+
+            .projects {
+                columns: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Projects.</h1>
+        <p>
+            A collection of websites, frontend experiments,
+            creative designs and development projects built
+            using HTML, CSS, JavaScript and modern web technologies.
+        </p>
+    </header>
+
+    <main>
+        <h2 class="section-heading">Explore my work</h2>
+
+        <div class="projects">
+
+            <!-- Featured projects -->
+
+            <a class="project featured" href="./Sheryians/">
+                <span class="project-number">01 / FEATURED PROJECT</span>
+                <h3>Sheryians</h3>
+                <p>A frontend development project showcasing web design and development.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="project featured" href="./GitHub-Finder/">
+                <span class="project-number">02 / FEATURED WEB APP</span>
+                <h3>GitHub Finder</h3>
+                <p>A GitHub profile finder application using the GitHub API.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <!-- Other projects -->
+
+            <a class="project" href="./client-corp-site/">
+                <span class="project-number">03 / WEBSITE</span>
+                <h3>Client Corporate Website</h3>
+                <p>A corporate website project.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="project" href="./-Luxeliving/">
+                <span class="project-number">04 / WEBSITE</span>
+                <h3>LuxeLiving</h3>
+                <p>A website design and development project.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="project" href="./animated/">
+                <span class="project-number">05 / EXPERIMENT</span>
+                <h3>Animated Website</h3>
+                <p>An experimental animated web project.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="project" href="./club-portfolio/">
+                <span class="project-number">06 / PORTFOLIO</span>
+                <h3>Club Portfolio</h3>
+                <p>A portfolio website project.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="project" href="./demo-bank/">
+                <span class="project-number">07 / WEB APP</span>
+                <h3>Demo Bank</h3>
+                <p>A banking interface demonstration.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="project" href="./gsap-Jeckson/">
+                <span class="project-number">08 / ANIMATION</span>
+                <h3>GSAP Jackson</h3>
+                <p>A web project exploring GSAP animations.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="project" href="./html-css-portfolio/">
+                <span class="project-number">09 / PORTFOLIO</span>
+                <h3>HTML & CSS Portfolio</h3>
+                <p>A portfolio built with HTML, CSS and JavaScript.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="project" href="./zenfy/">
+                <span class="project-number">10 / WEBSITE</span>
+                <h3>Zenfy</h3>
+                <p>A multi-page website project.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>
+            Designed & developed by
+            <a href="https://github.com/amitdotexe" target="_blank" rel="noopener noreferrer">
+                Amit Mallick
+            </a>
+            ·
+            <a href="https://github.com/amitdotexe/portfolio" target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>

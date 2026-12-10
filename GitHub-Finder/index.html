@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🧑‍💻 GitHub Finder</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --mint: #b4d7cd;
+        --steel: #8ea8c3;
+        --orange: #f47321;
+        --ink: #1e2b38;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: var(--mint);
+        color: var(--ink);
+      }
+      .hover-effect:hover {
+        transform: scale(1.05);
+        transition: transform 0.2s ease-in-out;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .hover-effect:hover {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-[#B4D7CD] text-[#1E2B38]">
+    <div class="min-h-screen flex flex-col items-center justify-center px-4 py-12">
+      <!-- Header -->
+      <div class="text-center mb-10">
+        <h1 class="text-5xl font-extrabold tracking-tight text-[#1E2B38]">
+          GitHub User Finder
+        </h1>
+        <div class="mx-auto mt-3 h-1 w-16 rounded-full bg-[#F47321]"></div>
+        <p class="noticeShow text-sm text-[#1E2B38]/70 mt-3"></p>
+      </div>
+
+      <!-- Search Section -->
+      <div class="w-full max-w-xl space-y-8">
+        <!-- Search Form -->
+        <form
+          class="flex items-center bg-[#8EA8C3]/40 rounded-2xl overflow-hidden border-2 border-[#8EA8C3] focus-within:border-[#F47321] transition"
+        >
+          <input
+            type="text"
+            placeholder="🔍 Search GitHub username"
+            class="searchBox flex-1 px-5 py-4 bg-transparent text-[#1E2B38] placeholder-[#1E2B38]/55 focus:outline-none text-base"
+          />
+          <button
+            type="submit"
+            class="button mr-[5px] rounded-xl bg-[#F47321] px-6 py-3 text-[#1E2B38] font-semibold hover:brightness-110 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E2B38] transition"
+          >
+            Search
+          </button>
+        </form>
+
+        <div class="dataBox"></div>
+      </div>
+
+      <!-- Footer -->
+      <p class="text-[#1E2B38]/70 text-xs mt-12">
+        Built with ❤️ using <span class="font-semibold text-[#1E2B38]">Tailwind CSS</span>
+      </p>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

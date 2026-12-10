@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corporate Homepage</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">MyCompany</div>
+        <div class="hamburger" onclick="toggleMenu()">
+          <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links" id="navLinks">
+          <a href="#">Homepage</a>
+          <a href="#products">Products</a>
+          <a href="#services">Services</a>
+          <a href="#about">About Us</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="carousel">
+      <img src="pictures\car12.jpg" class="active" alt="Promotion 1" />
+      <img src="pictures\car22.jpg" alt="Promotion 2" />
+      <img src="pictures\car33.jpg" alt="Promotion 3" />
+    </section>
+    <div class="carousel-dots" id="carouselDots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+
+    <section id="products" class="products">
+      <div class="product">
+        <img src="pictures\product11.jpg" alt="Product 1" />
+        <h3>Product 1</h3>
+        <p>Intro text</p>
+      </div>
+      <div class="product">
+        <img src="pictures\product22.jpg" alt="Product 2" />
+        <h3>Product 2</h3>
+        <p>Intro text</p>
+      </div>
+      <div class="product">
+        <img src="pictures\product33.jpg" alt="Product 3" />
+        <h3>Product 3</h3>
+        <p>Intro text</p>
+      </div>
+      <div class="product">
+        <img src="pictures\product44.jpg" alt="Product 4" />
+        <h3>Product 4</h3>
+        <p>Intro text</p>
+      </div>
+      <div class="product">
+        <img src="pictures\product11.jpg" alt="Product 5" />
+        <h3>Product 5</h3>
+        <p>Intro text</p>
+      </div>
+      <div class="product">
+        <img src="pictures\product22.jpg" alt="Product 6" />
+        <h3>Product 6</h3>
+        <p>Intro text</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact Us</h2>
+      <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="tel" id="phone" placeholder="Phone Number" required />
+        <input type="email" id="email" placeholder="Email Address" required />
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>Company Address: 123 Corporate Ave, City, Country</p>
+      <p>&copy; 2025 MyCompany. All rights reserved.</p>
+      <div class="social-icons">
+        <i class="fab fa-weixin"></i>
+        <i class="fab fa-weibo"></i>
+        <i class="fab fa-linkedin"></i>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

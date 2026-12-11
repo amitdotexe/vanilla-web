@@ -1,0 +1,460 @@
+Date,Day,Week_Number,Is_Weekend,Academic_Phase,Academic_Event,Time_Slot,Time_Range,Temperature_C,Days_To_Next_Exam,Library_Capacity,Student_Count,Occupancy_Percent
+2026-07-20,Monday,1,No,Pre-Classes,,Morning,08:00-12:00,29.6,63,500,14,2.8
+2026-07-20,Monday,1,No,Pre-Classes,,Afternoon,12:00-16:00,33.2,63,500,23,4.6
+2026-07-20,Monday,1,No,Pre-Classes,,Evening,16:00-21:00,29.1,63,500,5,1.0
+2026-07-21,Tuesday,1,No,Pre-Classes,,Morning,08:00-12:00,30.8,62,500,13,2.6
+2026-07-21,Tuesday,1,No,Pre-Classes,,Afternoon,12:00-16:00,29.8,62,500,16,3.2
+2026-07-21,Tuesday,1,No,Pre-Classes,,Evening,16:00-21:00,32.7,62,500,29,5.8
+2026-07-22,Wednesday,1,No,Pre-Classes,,Morning,08:00-12:00,33.2,61,500,12,2.4
+2026-07-22,Wednesday,1,No,Pre-Classes,,Afternoon,12:00-16:00,29.7,61,500,21,4.2
+2026-07-22,Wednesday,1,No,Pre-Classes,,Evening,16:00-21:00,29.5,61,500,24,4.8
+2026-07-23,Thursday,1,No,Pre-Classes,,Morning,08:00-12:00,31.0,60,500,20,4.0
+2026-07-23,Thursday,1,No,Pre-Classes,,Afternoon,12:00-16:00,29.9,60,500,15,3.0
+2026-07-23,Thursday,1,No,Pre-Classes,,Evening,16:00-21:00,30.8,60,500,32,6.4
+2026-07-24,Friday,1,No,Pre-Classes,,Morning,08:00-12:00,30.3,59,500,8,1.6
+2026-07-24,Friday,1,No,Pre-Classes,,Afternoon,12:00-16:00,31.6,59,500,21,4.2
+2026-07-24,Friday,1,No,Pre-Classes,,Evening,16:00-21:00,31.7,59,500,25,5.0
+2026-07-25,Saturday,1,Yes,Pre-Classes,,Morning,08:00-12:00,30.1,58,500,28,5.6
+2026-07-25,Saturday,1,Yes,Pre-Classes,,Afternoon,12:00-16:00,29.4,58,500,8,1.6
+2026-07-25,Saturday,1,Yes,Pre-Classes,,Evening,16:00-21:00,32.9,58,500,22,4.4
+2026-07-26,Sunday,1,Yes,Pre-Classes,,Morning,08:00-12:00,29.2,57,500,8,1.6
+2026-07-26,Sunday,1,Yes,Pre-Classes,,Afternoon,12:00-16:00,31.9,57,500,5,1.0
+2026-07-26,Sunday,1,Yes,Pre-Classes,,Evening,16:00-21:00,31.7,57,500,23,4.6
+2026-07-27,Monday,2,No,Regular Classes,,Morning,08:00-12:00,31.0,56,500,15,3.0
+2026-07-27,Monday,2,No,Regular Classes,,Afternoon,12:00-16:00,31.0,56,500,30,6.0
+2026-07-27,Monday,2,No,Regular Classes,,Evening,16:00-21:00,31.0,56,500,45,9.0
+2026-07-28,Tuesday,2,No,Regular Classes,,Morning,08:00-12:00,30.6,55,500,27,5.4
+2026-07-28,Tuesday,2,No,Regular Classes,,Afternoon,12:00-16:00,31.6,55,500,32,6.4
+2026-07-28,Tuesday,2,No,Regular Classes,,Evening,16:00-21:00,29.9,55,500,24,4.8
+2026-07-29,Wednesday,2,No,Regular Classes,,Morning,08:00-12:00,29.2,54,500,17,3.4
+2026-07-29,Wednesday,2,No,Regular Classes,,Afternoon,12:00-16:00,33.0,54,500,27,5.4
+2026-07-29,Wednesday,2,No,Regular Classes,,Evening,16:00-21:00,32.0,54,500,30,6.0
+2026-07-30,Thursday,2,No,Regular Classes,,Morning,08:00-12:00,29.6,53,500,6,1.2
+2026-07-30,Thursday,2,No,Regular Classes,,Afternoon,12:00-16:00,31.2,53,500,31,6.2
+2026-07-30,Thursday,2,No,Regular Classes,,Evening,16:00-21:00,31.6,53,500,44,8.8
+2026-07-31,Friday,2,No,Regular Classes,,Morning,08:00-12:00,29.2,52,500,18,3.6
+2026-07-31,Friday,2,No,Regular Classes,,Afternoon,12:00-16:00,29.7,52,500,37,7.4
+2026-07-31,Friday,2,No,Regular Classes,,Evening,16:00-21:00,28.0,52,500,26,5.2
+2026-08-01,Saturday,2,Yes,Regular Classes,,Morning,08:00-12:00,30.8,51,500,8,1.6
+2026-08-01,Saturday,2,Yes,Regular Classes,,Afternoon,12:00-16:00,31.2,51,500,24,4.8
+2026-08-01,Saturday,2,Yes,Regular Classes,,Evening,16:00-21:00,30.2,51,500,25,5.0
+2026-08-02,Sunday,2,Yes,Regular Classes,,Morning,08:00-12:00,29.2,50,500,22,4.4
+2026-08-02,Sunday,2,Yes,Regular Classes,,Afternoon,12:00-16:00,28.6,50,500,27,5.4
+2026-08-02,Sunday,2,Yes,Regular Classes,,Evening,16:00-21:00,29.1,50,500,26,5.2
+2026-08-03,Monday,3,No,Regular Classes,,Morning,08:00-12:00,30.5,49,500,10,2.0
+2026-08-03,Monday,3,No,Regular Classes,,Afternoon,12:00-16:00,29.7,49,500,25,5.0
+2026-08-03,Monday,3,No,Regular Classes,,Evening,16:00-21:00,30.5,49,500,42,8.4
+2026-08-04,Tuesday,3,No,Regular Classes,,Morning,08:00-12:00,29.3,48,500,27,5.4
+2026-08-04,Tuesday,3,No,Regular Classes,,Afternoon,12:00-16:00,29.4,48,500,25,5.0
+2026-08-04,Tuesday,3,No,Regular Classes,,Evening,16:00-21:00,26.9,48,500,22,4.4
+2026-08-05,Wednesday,3,No,Regular Classes,,Morning,08:00-12:00,27.6,47,500,9,1.8
+2026-08-05,Wednesday,3,No,Regular Classes,,Afternoon,12:00-16:00,27.8,47,500,33,6.6
+2026-08-05,Wednesday,3,No,Regular Classes,,Evening,16:00-21:00,31.7,47,500,34,6.8
+2026-08-06,Thursday,3,No,Regular Classes,,Morning,08:00-12:00,30.6,46,500,18,3.6
+2026-08-06,Thursday,3,No,Regular Classes,,Afternoon,12:00-16:00,28.9,46,500,21,4.2
+2026-08-06,Thursday,3,No,Regular Classes,,Evening,16:00-21:00,28.6,46,500,29,5.8
+2026-08-07,Friday,3,No,Regular Classes,,Morning,08:00-12:00,26.0,45,500,28,5.6
+2026-08-07,Friday,3,No,Regular Classes,,Afternoon,12:00-16:00,29.6,45,500,33,6.6
+2026-08-07,Friday,3,No,Regular Classes,,Evening,16:00-21:00,26.5,45,500,32,6.4
+2026-08-08,Saturday,3,Yes,Regular Classes,,Morning,08:00-12:00,28.0,44,500,17,3.4
+2026-08-08,Saturday,3,Yes,Regular Classes,,Afternoon,12:00-16:00,29.0,44,500,25,5.0
+2026-08-08,Saturday,3,Yes,Regular Classes,,Evening,16:00-21:00,28.6,44,500,44,8.8
+2026-08-09,Sunday,3,Yes,Regular Classes,,Morning,08:00-12:00,29.2,43,500,7,1.4
+2026-08-09,Sunday,3,Yes,Regular Classes,,Afternoon,12:00-16:00,31.3,43,500,25,5.0
+2026-08-09,Sunday,3,Yes,Regular Classes,,Evening,16:00-21:00,29.5,43,500,37,7.4
+2026-08-10,Monday,4,No,Regular Classes,,Morning,08:00-12:00,26.6,42,500,34,6.8
+2026-08-10,Monday,4,No,Regular Classes,,Afternoon,12:00-16:00,27.1,42,500,24,4.8
+2026-08-10,Monday,4,No,Regular Classes,,Evening,16:00-21:00,26.3,42,500,34,6.8
+2026-08-11,Tuesday,4,No,Regular Classes,,Morning,08:00-12:00,28.2,41,500,27,5.4
+2026-08-11,Tuesday,4,No,Regular Classes,,Afternoon,12:00-16:00,26.8,41,500,16,3.2
+2026-08-11,Tuesday,4,No,Regular Classes,,Evening,16:00-21:00,30.1,41,500,40,8.0
+2026-08-12,Wednesday,4,No,Regular Classes,,Morning,08:00-12:00,33.7,40,500,39,7.8
+2026-08-12,Wednesday,4,No,Regular Classes,,Afternoon,12:00-16:00,26.7,40,500,33,6.6
+2026-08-12,Wednesday,4,No,Regular Classes,,Evening,16:00-21:00,29.0,40,500,18,3.6
+2026-08-13,Thursday,4,No,Regular Classes,,Morning,08:00-12:00,27.6,39,500,14,2.8
+2026-08-13,Thursday,4,No,Regular Classes,,Afternoon,12:00-16:00,28.1,39,500,24,4.8
+2026-08-13,Thursday,4,No,Regular Classes,,Evening,16:00-21:00,28.6,39,500,47,9.4
+2026-08-14,Friday,4,No,Regular Classes,,Morning,08:00-12:00,26.4,38,500,19,3.8
+2026-08-14,Friday,4,No,Regular Classes,,Afternoon,12:00-16:00,27.3,38,500,14,2.8
+2026-08-14,Friday,4,No,Regular Classes,,Evening,16:00-21:00,31.4,38,500,37,7.4
+2026-08-15,Saturday,4,Yes,Regular Classes,Independence Day,Morning,08:00-12:00,29.9,37,500,17,3.4
+2026-08-15,Saturday,4,Yes,Regular Classes,Independence Day,Afternoon,12:00-16:00,26.0,37,500,18,3.6
+2026-08-15,Saturday,4,Yes,Regular Classes,Independence Day,Evening,16:00-21:00,26.8,37,500,21,4.2
+2026-08-16,Sunday,4,Yes,Regular Classes,,Morning,08:00-12:00,26.5,36,500,35,7.0
+2026-08-16,Sunday,4,Yes,Regular Classes,,Afternoon,12:00-16:00,26.3,36,500,30,6.0
+2026-08-16,Sunday,4,Yes,Regular Classes,,Evening,16:00-21:00,28.7,36,500,38,7.6
+2026-08-17,Monday,5,No,Regular Classes,,Morning,08:00-12:00,27.8,35,500,20,4.0
+2026-08-17,Monday,5,No,Regular Classes,,Afternoon,12:00-16:00,28.6,35,500,23,4.6
+2026-08-17,Monday,5,No,Regular Classes,,Evening,16:00-21:00,25.6,35,500,33,6.6
+2026-08-18,Tuesday,5,No,Regular Classes,,Morning,08:00-12:00,28.0,34,500,9,1.8
+2026-08-18,Tuesday,5,No,Regular Classes,,Afternoon,12:00-16:00,28.0,34,500,43,8.6
+2026-08-18,Tuesday,5,No,Regular Classes,,Evening,16:00-21:00,28.2,34,500,37,7.4
+2026-08-19,Wednesday,5,No,Regular Classes,,Morning,08:00-12:00,28.0,33,500,33,6.6
+2026-08-19,Wednesday,5,No,Regular Classes,,Afternoon,12:00-16:00,29.6,33,500,26,5.2
+2026-08-19,Wednesday,5,No,Regular Classes,,Evening,16:00-21:00,30.3,33,500,41,8.2
+2026-08-20,Thursday,5,No,Regular Classes,,Morning,08:00-12:00,25.2,32,500,23,4.6
+2026-08-20,Thursday,5,No,Regular Classes,,Afternoon,12:00-16:00,30.4,32,500,17,3.4
+2026-08-20,Thursday,5,No,Regular Classes,,Evening,16:00-21:00,27.1,32,500,53,10.6
+2026-08-21,Friday,5,No,Regular Classes,,Morning,08:00-12:00,29.9,31,500,17,3.4
+2026-08-21,Friday,5,No,Regular Classes,,Afternoon,12:00-16:00,25.7,31,500,19,3.8
+2026-08-21,Friday,5,No,Regular Classes,,Evening,16:00-21:00,26.6,31,500,43,8.6
+2026-08-22,Saturday,5,Yes,Regular Classes,,Morning,08:00-12:00,26.9,30,500,16,3.2
+2026-08-22,Saturday,5,Yes,Regular Classes,,Afternoon,12:00-16:00,29.7,30,500,26,5.2
+2026-08-22,Saturday,5,Yes,Regular Classes,,Evening,16:00-21:00,28.3,30,500,30,6.0
+2026-08-23,Sunday,5,Yes,Regular Classes,,Morning,08:00-12:00,27.0,29,500,5,1.0
+2026-08-23,Sunday,5,Yes,Regular Classes,,Afternoon,12:00-16:00,24.9,29,500,15,3.0
+2026-08-23,Sunday,5,Yes,Regular Classes,,Evening,16:00-21:00,26.4,29,500,21,4.2
+2026-08-24,Monday,6,No,Quiz Week,Quiz Week,Morning,08:00-12:00,24.5,28,500,36,7.2
+2026-08-24,Monday,6,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,26.0,28,500,39,7.8
+2026-08-24,Monday,6,No,Quiz Week,Quiz Week,Evening,16:00-21:00,28.7,28,500,47,9.4
+2026-08-25,Tuesday,6,No,Quiz Week,Quiz Week,Morning,08:00-12:00,29.2,27,500,33,6.6
+2026-08-25,Tuesday,6,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,25.5,27,500,37,7.4
+2026-08-25,Tuesday,6,No,Quiz Week,Quiz Week,Evening,16:00-21:00,27.2,27,500,48,9.6
+2026-08-26,Wednesday,6,No,Quiz Week,Quiz Week,Morning,08:00-12:00,24.7,26,500,29,5.8
+2026-08-26,Wednesday,6,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,27.1,26,500,40,8.0
+2026-08-26,Wednesday,6,No,Quiz Week,Quiz Week,Evening,16:00-21:00,30.0,26,500,73,14.6
+2026-08-27,Thursday,6,No,Quiz Week,Quiz Week,Morning,08:00-12:00,26.0,25,500,20,4.0
+2026-08-27,Thursday,6,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,25.5,25,500,26,5.2
+2026-08-27,Thursday,6,No,Quiz Week,Quiz Week,Evening,16:00-21:00,28.7,25,500,53,10.6
+2026-08-28,Friday,6,No,Quiz Week,Sports Fest,Morning,08:00-12:00,25.2,24,500,21,4.2
+2026-08-28,Friday,6,No,Quiz Week,Sports Fest,Afternoon,12:00-16:00,26.1,24,500,20,4.0
+2026-08-28,Friday,6,No,Quiz Week,Sports Fest,Evening,16:00-21:00,25.4,24,500,40,8.0
+2026-08-29,Saturday,6,Yes,Regular Classes,,Morning,08:00-12:00,26.1,23,500,8,1.6
+2026-08-29,Saturday,6,Yes,Regular Classes,,Afternoon,12:00-16:00,23.6,23,500,7,1.4
+2026-08-29,Saturday,6,Yes,Regular Classes,,Evening,16:00-21:00,24.0,23,500,48,9.6
+2026-08-30,Sunday,6,Yes,Regular Classes,,Morning,08:00-12:00,29.4,22,500,6,1.2
+2026-08-30,Sunday,6,Yes,Regular Classes,,Afternoon,12:00-16:00,24.0,22,500,49,9.8
+2026-08-30,Sunday,6,Yes,Regular Classes,,Evening,16:00-21:00,26.8,22,500,26,5.2
+2026-08-31,Monday,7,No,Regular Classes,,Morning,08:00-12:00,24.2,21,500,36,7.2
+2026-08-31,Monday,7,No,Regular Classes,,Afternoon,12:00-16:00,27.4,21,500,27,5.4
+2026-08-31,Monday,7,No,Regular Classes,,Evening,16:00-21:00,25.3,21,500,42,8.4
+2026-09-01,Tuesday,7,No,Regular Classes,,Morning,08:00-12:00,23.4,20,500,20,4.0
+2026-09-01,Tuesday,7,No,Regular Classes,,Afternoon,12:00-16:00,25.4,20,500,27,5.4
+2026-09-01,Tuesday,7,No,Regular Classes,,Evening,16:00-21:00,24.9,20,500,40,8.0
+2026-09-02,Wednesday,7,No,Regular Classes,,Morning,08:00-12:00,27.6,19,500,25,5.0
+2026-09-02,Wednesday,7,No,Regular Classes,,Afternoon,12:00-16:00,26.4,19,500,31,6.2
+2026-09-02,Wednesday,7,No,Regular Classes,,Evening,16:00-21:00,25.8,19,500,38,7.6
+2026-09-03,Thursday,7,No,Regular Classes,,Morning,08:00-12:00,26.2,18,500,14,2.8
+2026-09-03,Thursday,7,No,Regular Classes,,Afternoon,12:00-16:00,29.4,18,500,28,5.6
+2026-09-03,Thursday,7,No,Regular Classes,,Evening,16:00-21:00,26.3,18,500,52,10.4
+2026-09-04,Friday,7,No,Regular Classes,,Morning,08:00-12:00,23.5,17,500,14,2.8
+2026-09-04,Friday,7,No,Regular Classes,,Afternoon,12:00-16:00,26.0,17,500,40,8.0
+2026-09-04,Friday,7,No,Regular Classes,,Evening,16:00-21:00,22.3,17,500,42,8.4
+2026-09-05,Saturday,7,Yes,Regular Classes,,Morning,08:00-12:00,26.2,16,500,25,5.0
+2026-09-05,Saturday,7,Yes,Regular Classes,,Afternoon,12:00-16:00,24.5,16,500,13,2.6
+2026-09-05,Saturday,7,Yes,Regular Classes,,Evening,16:00-21:00,25.5,16,500,32,6.4
+2026-09-06,Sunday,7,Yes,Regular Classes,,Morning,08:00-12:00,25.0,15,500,14,2.8
+2026-09-06,Sunday,7,Yes,Regular Classes,,Afternoon,12:00-16:00,25.5,15,500,20,4.0
+2026-09-06,Sunday,7,Yes,Regular Classes,,Evening,16:00-21:00,20.6,15,500,42,8.4
+2026-09-07,Monday,8,No,Regular Classes,,Morning,08:00-12:00,25.4,14,500,19,3.8
+2026-09-07,Monday,8,No,Regular Classes,,Afternoon,12:00-16:00,24.4,14,500,32,6.4
+2026-09-07,Monday,8,No,Regular Classes,,Evening,16:00-21:00,25.7,14,500,22,4.4
+2026-09-08,Tuesday,8,No,Regular Classes,,Morning,08:00-12:00,22.2,13,500,36,7.2
+2026-09-08,Tuesday,8,No,Regular Classes,,Afternoon,12:00-16:00,24.4,13,500,37,7.4
+2026-09-08,Tuesday,8,No,Regular Classes,,Evening,16:00-21:00,23.1,13,500,37,7.4
+2026-09-09,Wednesday,8,No,Regular Classes,,Morning,08:00-12:00,27.2,12,500,18,3.6
+2026-09-09,Wednesday,8,No,Regular Classes,,Afternoon,12:00-16:00,28.0,12,500,35,7.0
+2026-09-09,Wednesday,8,No,Regular Classes,,Evening,16:00-21:00,25.6,12,500,48,9.6
+2026-09-10,Thursday,8,No,Regular Classes,,Morning,08:00-12:00,25.5,11,500,37,7.4
+2026-09-10,Thursday,8,No,Regular Classes,,Afternoon,12:00-16:00,24.2,11,500,37,7.4
+2026-09-10,Thursday,8,No,Regular Classes,,Evening,16:00-21:00,23.5,11,500,38,7.6
+2026-09-11,Friday,8,No,Regular Classes,,Morning,08:00-12:00,22.5,10,500,30,6.0
+2026-09-11,Friday,8,No,Regular Classes,,Afternoon,12:00-16:00,24.2,10,500,36,7.2
+2026-09-11,Friday,8,No,Regular Classes,,Evening,16:00-21:00,25.9,10,500,48,9.6
+2026-09-12,Saturday,8,Yes,Regular Classes,,Morning,08:00-12:00,25.8,9,500,33,6.6
+2026-09-12,Saturday,8,Yes,Regular Classes,,Afternoon,12:00-16:00,24.3,9,500,9,1.8
+2026-09-12,Saturday,8,Yes,Regular Classes,,Evening,16:00-21:00,23.5,9,500,19,3.8
+2026-09-13,Sunday,8,Yes,Regular Classes,,Morning,08:00-12:00,25.5,8,500,30,6.0
+2026-09-13,Sunday,8,Yes,Regular Classes,,Afternoon,12:00-16:00,22.5,8,500,16,3.2
+2026-09-13,Sunday,8,Yes,Regular Classes,,Evening,16:00-21:00,22.1,8,500,30,6.0
+2026-09-14,Monday,9,No,Before Mid-Term,,Morning,08:00-12:00,24.8,7,500,33,6.6
+2026-09-14,Monday,9,No,Before Mid-Term,,Afternoon,12:00-16:00,25.3,7,500,65,13.0
+2026-09-14,Monday,9,No,Before Mid-Term,,Evening,16:00-21:00,24.7,7,500,50,10.0
+2026-09-15,Tuesday,9,No,Before Mid-Term,Engineer's Day,Morning,08:00-12:00,24.8,6,500,40,8.0
+2026-09-15,Tuesday,9,No,Before Mid-Term,Engineer's Day,Afternoon,12:00-16:00,20.3,6,500,69,13.8
+2026-09-15,Tuesday,9,No,Before Mid-Term,Engineer's Day,Evening,16:00-21:00,25.1,6,500,65,13.0
+2026-09-16,Wednesday,9,No,Before Mid-Term,,Morning,08:00-12:00,26.6,5,500,25,5.0
+2026-09-16,Wednesday,9,No,Before Mid-Term,,Afternoon,12:00-16:00,25.5,5,500,58,11.6
+2026-09-16,Wednesday,9,No,Before Mid-Term,,Evening,16:00-21:00,25.4,5,500,65,13.0
+2026-09-17,Thursday,9,No,Before Mid-Term,,Morning,08:00-12:00,24.2,4,500,49,9.8
+2026-09-17,Thursday,9,No,Before Mid-Term,,Afternoon,12:00-16:00,24.3,4,500,57,11.4
+2026-09-17,Thursday,9,No,Before Mid-Term,,Evening,16:00-21:00,23.5,4,500,62,12.4
+2026-09-18,Friday,9,No,Before Mid-Term,,Morning,08:00-12:00,24.4,3,500,38,7.6
+2026-09-18,Friday,9,No,Before Mid-Term,,Afternoon,12:00-16:00,21.8,3,500,64,12.8
+2026-09-18,Friday,9,No,Before Mid-Term,,Evening,16:00-21:00,26.3,3,500,69,13.8
+2026-09-19,Saturday,9,Yes,Before Mid-Term,,Morning,08:00-12:00,22.1,2,500,24,4.8
+2026-09-19,Saturday,9,Yes,Before Mid-Term,,Afternoon,12:00-16:00,25.1,2,500,44,8.8
+2026-09-19,Saturday,9,Yes,Before Mid-Term,,Evening,16:00-21:00,25.9,2,500,55,11.0
+2026-09-20,Sunday,9,Yes,Before Mid-Term,,Morning,08:00-12:00,24.9,1,500,38,7.6
+2026-09-20,Sunday,9,Yes,Before Mid-Term,,Afternoon,12:00-16:00,27.6,1,500,48,9.6
+2026-09-20,Sunday,9,Yes,Before Mid-Term,,Evening,16:00-21:00,19.8,1,500,53,10.6
+2026-09-21,Monday,10,No,Mid-Term Exam,Mid-Term Exams,Morning,08:00-12:00,22.5,0,500,51,10.2
+2026-09-21,Monday,10,No,Mid-Term Exam,Mid-Term Exams,Afternoon,12:00-16:00,25.6,0,500,52,10.4
+2026-09-21,Monday,10,No,Mid-Term Exam,Mid-Term Exams,Evening,16:00-21:00,21.0,0,500,51,10.2
+2026-09-22,Tuesday,10,No,Mid-Term Exam,Mid-Term Exams,Morning,08:00-12:00,21.7,69,500,22,4.4
+2026-09-22,Tuesday,10,No,Mid-Term Exam,Mid-Term Exams,Afternoon,12:00-16:00,24.1,69,500,55,11.0
+2026-09-22,Tuesday,10,No,Mid-Term Exam,Mid-Term Exams,Evening,16:00-21:00,20.6,69,500,68,13.6
+2026-09-23,Wednesday,10,No,Mid-Term Exam,Mid-Term Exams,Morning,08:00-12:00,23.1,68,500,16,3.2
+2026-09-23,Wednesday,10,No,Mid-Term Exam,Mid-Term Exams,Afternoon,12:00-16:00,23.8,68,500,47,9.4
+2026-09-23,Wednesday,10,No,Mid-Term Exam,Mid-Term Exams,Evening,16:00-21:00,23.3,68,500,72,14.4
+2026-09-24,Thursday,10,No,Mid-Term Exam,Mid-Term Exams,Morning,08:00-12:00,23.3,67,500,44,8.8
+2026-09-24,Thursday,10,No,Mid-Term Exam,Mid-Term Exams,Afternoon,12:00-16:00,21.6,67,500,56,11.2
+2026-09-24,Thursday,10,No,Mid-Term Exam,Mid-Term Exams,Evening,16:00-21:00,23.2,67,500,64,12.8
+2026-09-25,Friday,10,No,Mid-Term Exam,Mid-Term Exams,Morning,08:00-12:00,22.1,66,500,44,8.8
+2026-09-25,Friday,10,No,Mid-Term Exam,Mid-Term Exams,Afternoon,12:00-16:00,22.3,66,500,56,11.2
+2026-09-25,Friday,10,No,Mid-Term Exam,Mid-Term Exams,Evening,16:00-21:00,24.3,66,500,65,13.0
+2026-09-26,Saturday,10,Yes,Mid-Term Exam,Mid-Term Exams,Morning,08:00-12:00,20.3,65,500,11,2.2
+2026-09-26,Saturday,10,Yes,Mid-Term Exam,Mid-Term Exams,Afternoon,12:00-16:00,18.4,65,500,27,5.4
+2026-09-26,Saturday,10,Yes,Mid-Term Exam,Mid-Term Exams,Evening,16:00-21:00,24.0,65,500,45,9.0
+2026-09-27,Sunday,10,Yes,Mid-Term Exam,Mid-Term Exams,Morning,08:00-12:00,22.9,64,500,26,5.2
+2026-09-27,Sunday,10,Yes,Mid-Term Exam,Mid-Term Exams,Afternoon,12:00-16:00,24.9,64,500,50,10.0
+2026-09-27,Sunday,10,Yes,Mid-Term Exam,Mid-Term Exams,Evening,16:00-21:00,24.9,64,500,51,10.2
+2026-09-28,Monday,11,No,Mid-Term Exam,Mid-Term Exams,Morning,08:00-12:00,20.9,63,500,38,7.6
+2026-09-28,Monday,11,No,Mid-Term Exam,Mid-Term Exams,Afternoon,12:00-16:00,19.7,63,500,46,9.2
+2026-09-28,Monday,11,No,Mid-Term Exam,Mid-Term Exams,Evening,16:00-21:00,21.7,63,500,58,11.6
+2026-09-29,Tuesday,11,No,Post Mid-Term,,Morning,08:00-12:00,25.3,62,500,30,6.0
+2026-09-29,Tuesday,11,No,Post Mid-Term,,Afternoon,12:00-16:00,22.9,62,500,19,3.8
+2026-09-29,Tuesday,11,No,Post Mid-Term,,Evening,16:00-21:00,23.1,62,500,31,6.2
+2026-09-30,Wednesday,11,No,Post Mid-Term,,Morning,08:00-12:00,18.8,61,500,21,4.2
+2026-09-30,Wednesday,11,No,Post Mid-Term,,Afternoon,12:00-16:00,21.0,61,500,40,8.0
+2026-09-30,Wednesday,11,No,Post Mid-Term,,Evening,16:00-21:00,20.2,61,500,35,7.0
+2026-10-01,Thursday,11,No,Post Mid-Term,Startup Day,Morning,08:00-12:00,22.8,60,500,16,3.2
+2026-10-01,Thursday,11,No,Post Mid-Term,Startup Day,Afternoon,12:00-16:00,22.6,60,500,29,5.8
+2026-10-01,Thursday,11,No,Post Mid-Term,Startup Day,Evening,16:00-21:00,24.4,60,500,43,8.6
+2026-10-02,Friday,11,No,Post Mid-Term,,Morning,08:00-12:00,19.2,59,500,19,3.8
+2026-10-02,Friday,11,No,Post Mid-Term,,Afternoon,12:00-16:00,21.3,59,500,41,8.2
+2026-10-02,Friday,11,No,Post Mid-Term,,Evening,16:00-21:00,22.5,59,500,50,10.0
+2026-10-03,Saturday,11,Yes,Post Mid-Term,,Morning,08:00-12:00,22.3,58,500,16,3.2
+2026-10-03,Saturday,11,Yes,Post Mid-Term,,Afternoon,12:00-16:00,25.5,58,500,42,8.4
+2026-10-03,Saturday,11,Yes,Post Mid-Term,,Evening,16:00-21:00,22.0,58,500,32,6.4
+2026-10-04,Sunday,11,Yes,Post Mid-Term,,Morning,08:00-12:00,20.1,57,500,27,5.4
+2026-10-04,Sunday,11,Yes,Post Mid-Term,,Afternoon,12:00-16:00,21.5,57,500,27,5.4
+2026-10-04,Sunday,11,Yes,Post Mid-Term,,Evening,16:00-21:00,20.1,57,500,34,6.8
+2026-10-05,Monday,12,No,Post Mid-Term,,Morning,08:00-12:00,17.7,56,500,8,1.6
+2026-10-05,Monday,12,No,Post Mid-Term,,Afternoon,12:00-16:00,20.6,56,500,21,4.2
+2026-10-05,Monday,12,No,Post Mid-Term,,Evening,16:00-21:00,24.9,56,500,37,7.4
+2026-10-06,Tuesday,12,No,Post Mid-Term,,Morning,08:00-12:00,19.6,55,500,32,6.4
+2026-10-06,Tuesday,12,No,Post Mid-Term,,Afternoon,12:00-16:00,20.6,55,500,34,6.8
+2026-10-06,Tuesday,12,No,Post Mid-Term,,Evening,16:00-21:00,21.7,55,500,37,7.4
+2026-10-07,Wednesday,12,No,Post Mid-Term,,Morning,08:00-12:00,20.6,54,500,28,5.6
+2026-10-07,Wednesday,12,No,Post Mid-Term,,Afternoon,12:00-16:00,19.1,54,500,41,8.2
+2026-10-07,Wednesday,12,No,Post Mid-Term,,Evening,16:00-21:00,25.9,54,500,40,8.0
+2026-10-08,Thursday,12,No,Post Mid-Term,,Morning,08:00-12:00,23.6,53,500,24,4.8
+2026-10-08,Thursday,12,No,Post Mid-Term,,Afternoon,12:00-16:00,22.1,53,500,32,6.4
+2026-10-08,Thursday,12,No,Post Mid-Term,,Evening,16:00-21:00,20.8,53,500,40,8.0
+2026-10-09,Friday,12,No,Post Mid-Term,,Morning,08:00-12:00,21.7,52,500,15,3.0
+2026-10-09,Friday,12,No,Post Mid-Term,,Afternoon,12:00-16:00,22.1,52,500,24,4.8
+2026-10-09,Friday,12,No,Post Mid-Term,,Evening,16:00-21:00,21.6,52,500,50,10.0
+2026-10-10,Saturday,12,Yes,Post Mid-Term,,Morning,08:00-12:00,21.6,51,500,15,3.0
+2026-10-10,Saturday,12,Yes,Post Mid-Term,,Afternoon,12:00-16:00,22.5,51,500,21,4.2
+2026-10-10,Saturday,12,Yes,Post Mid-Term,,Evening,16:00-21:00,20.2,51,500,15,3.0
+2026-10-11,Sunday,12,Yes,Post Mid-Term,,Morning,08:00-12:00,18.0,50,500,5,1.0
+2026-10-11,Sunday,12,Yes,Post Mid-Term,,Afternoon,12:00-16:00,22.3,50,500,36,7.2
+2026-10-11,Sunday,12,Yes,Post Mid-Term,,Evening,16:00-21:00,18.0,50,500,25,5.0
+2026-10-12,Monday,13,No,Post Mid-Term,,Morning,08:00-12:00,19.6,49,500,5,1.0
+2026-10-12,Monday,13,No,Post Mid-Term,,Afternoon,12:00-16:00,21.3,49,500,53,10.6
+2026-10-12,Monday,13,No,Post Mid-Term,,Evening,16:00-21:00,21.4,49,500,35,7.0
+2026-10-13,Tuesday,13,No,Post Mid-Term,,Morning,08:00-12:00,19.9,48,500,8,1.6
+2026-10-13,Tuesday,13,No,Post Mid-Term,,Afternoon,12:00-16:00,20.3,48,500,32,6.4
+2026-10-13,Tuesday,13,No,Post Mid-Term,,Evening,16:00-21:00,21.0,48,500,47,9.4
+2026-10-14,Wednesday,13,No,Post Mid-Term,,Morning,08:00-12:00,19.1,47,500,28,5.6
+2026-10-14,Wednesday,13,No,Post Mid-Term,,Afternoon,12:00-16:00,23.2,47,500,39,7.8
+2026-10-14,Wednesday,13,No,Post Mid-Term,,Evening,16:00-21:00,18.7,47,500,31,6.2
+2026-10-15,Thursday,13,No,Post Mid-Term,,Morning,08:00-12:00,19.8,46,500,34,6.8
+2026-10-15,Thursday,13,No,Post Mid-Term,,Afternoon,12:00-16:00,19.4,46,500,44,8.8
+2026-10-15,Thursday,13,No,Post Mid-Term,,Evening,16:00-21:00,20.4,46,500,53,10.6
+2026-10-16,Friday,13,No,Post Mid-Term,,Morning,08:00-12:00,22.8,45,500,25,5.0
+2026-10-16,Friday,13,No,Post Mid-Term,,Afternoon,12:00-16:00,18.3,45,500,28,5.6
+2026-10-16,Friday,13,No,Post Mid-Term,,Evening,16:00-21:00,20.8,45,500,36,7.2
+2026-10-17,Saturday,13,Yes,Post Mid-Term,NITJ Foundation Day,Morning,08:00-12:00,21.0,44,500,5,1.0
+2026-10-17,Saturday,13,Yes,Post Mid-Term,NITJ Foundation Day,Afternoon,12:00-16:00,22.0,44,500,19,3.8
+2026-10-17,Saturday,13,Yes,Post Mid-Term,NITJ Foundation Day,Evening,16:00-21:00,18.5,44,500,10,2.0
+2026-10-18,Sunday,13,Yes,Post Mid-Term,,Morning,08:00-12:00,18.3,43,500,5,1.0
+2026-10-18,Sunday,13,Yes,Post Mid-Term,,Afternoon,12:00-16:00,19.4,43,500,26,5.2
+2026-10-18,Sunday,13,Yes,Post Mid-Term,,Evening,16:00-21:00,19.5,43,500,29,5.8
+2026-10-19,Monday,14,No,Quiz Week,Quiz Week,Morning,08:00-12:00,17.8,42,500,30,6.0
+2026-10-19,Monday,14,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,20.8,42,500,45,9.0
+2026-10-19,Monday,14,No,Quiz Week,Quiz Week,Evening,16:00-21:00,20.6,42,500,53,10.6
+2026-10-20,Tuesday,14,No,Quiz Week,Quiz Week,Morning,08:00-12:00,23.2,41,500,31,6.2
+2026-10-20,Tuesday,14,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,19.0,41,500,38,7.6
+2026-10-20,Tuesday,14,No,Quiz Week,Quiz Week,Evening,16:00-21:00,17.7,41,500,43,8.6
+2026-10-21,Wednesday,14,No,Quiz Week,Quiz Week,Morning,08:00-12:00,17.8,40,500,17,3.4
+2026-10-21,Wednesday,14,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,20.0,40,500,38,7.6
+2026-10-21,Wednesday,14,No,Quiz Week,Quiz Week,Evening,16:00-21:00,18.0,40,500,50,10.0
+2026-10-22,Thursday,14,No,Quiz Week,Quiz Week,Morning,08:00-12:00,20.6,39,500,36,7.2
+2026-10-22,Thursday,14,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,18.1,39,500,37,7.4
+2026-10-22,Thursday,14,No,Quiz Week,Quiz Week,Evening,16:00-21:00,19.6,39,500,55,11.0
+2026-10-23,Friday,14,No,Quiz Week,Quiz Week,Morning,08:00-12:00,19.0,38,500,15,3.0
+2026-10-23,Friday,14,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,17.5,38,500,41,8.2
+2026-10-23,Friday,14,No,Quiz Week,Quiz Week,Evening,16:00-21:00,16.5,38,500,52,10.4
+2026-10-24,Saturday,14,Yes,Post Mid-Term,,Morning,08:00-12:00,21.2,37,500,29,5.8
+2026-10-24,Saturday,14,Yes,Post Mid-Term,,Afternoon,12:00-16:00,19.6,37,500,22,4.4
+2026-10-24,Saturday,14,Yes,Post Mid-Term,,Evening,16:00-21:00,16.9,37,500,9,1.8
+2026-10-25,Sunday,14,Yes,Post Mid-Term,,Morning,08:00-12:00,16.9,36,500,15,3.0
+2026-10-25,Sunday,14,Yes,Post Mid-Term,,Afternoon,12:00-16:00,22.5,36,500,31,6.2
+2026-10-25,Sunday,14,Yes,Post Mid-Term,,Evening,16:00-21:00,17.4,36,500,21,4.2
+2026-10-26,Monday,15,No,Post Mid-Term,,Morning,08:00-12:00,21.6,35,500,24,4.8
+2026-10-26,Monday,15,No,Post Mid-Term,,Afternoon,12:00-16:00,19.2,35,500,20,4.0
+2026-10-26,Monday,15,No,Post Mid-Term,,Evening,16:00-21:00,15.8,35,500,56,11.2
+2026-10-27,Tuesday,15,No,Post Mid-Term,,Morning,08:00-12:00,17.8,34,500,11,2.2
+2026-10-27,Tuesday,15,No,Post Mid-Term,,Afternoon,12:00-16:00,20.1,34,500,26,5.2
+2026-10-27,Tuesday,15,No,Post Mid-Term,,Evening,16:00-21:00,15.4,34,500,42,8.4
+2026-10-28,Wednesday,15,No,Post Mid-Term,,Morning,08:00-12:00,17.4,33,500,27,5.4
+2026-10-28,Wednesday,15,No,Post Mid-Term,,Afternoon,12:00-16:00,17.3,33,500,43,8.6
+2026-10-28,Wednesday,15,No,Post Mid-Term,,Evening,16:00-21:00,19.4,33,500,34,6.8
+2026-10-29,Thursday,15,No,Post Mid-Term,,Morning,08:00-12:00,19.1,32,500,29,5.8
+2026-10-29,Thursday,15,No,Post Mid-Term,,Afternoon,12:00-16:00,19.3,32,500,16,3.2
+2026-10-29,Thursday,15,No,Post Mid-Term,,Evening,16:00-21:00,18.8,32,500,31,6.2
+2026-10-30,Friday,15,No,Post Mid-Term,,Morning,08:00-12:00,19.0,31,500,9,1.8
+2026-10-30,Friday,15,No,Post Mid-Term,,Afternoon,12:00-16:00,15.9,31,500,24,4.8
+2026-10-30,Friday,15,No,Post Mid-Term,,Evening,16:00-21:00,18.6,31,500,46,9.2
+2026-10-31,Saturday,15,Yes,Post Mid-Term,,Morning,08:00-12:00,20.7,30,500,12,2.4
+2026-10-31,Saturday,15,Yes,Post Mid-Term,,Afternoon,12:00-16:00,18.1,30,500,20,4.0
+2026-10-31,Saturday,15,Yes,Post Mid-Term,,Evening,16:00-21:00,17.0,30,500,34,6.8
+2026-11-01,Sunday,15,Yes,Post Mid-Term,,Morning,08:00-12:00,17.0,29,500,22,4.4
+2026-11-01,Sunday,15,Yes,Post Mid-Term,,Afternoon,12:00-16:00,20.4,29,500,21,4.2
+2026-11-01,Sunday,15,Yes,Post Mid-Term,,Evening,16:00-21:00,13.6,29,500,22,4.4
+2026-11-02,Monday,16,No,Post Mid-Term,,Morning,08:00-12:00,22.4,28,500,37,7.4
+2026-11-02,Monday,16,No,Post Mid-Term,,Afternoon,12:00-16:00,14.3,28,500,28,5.6
+2026-11-02,Monday,16,No,Post Mid-Term,,Evening,16:00-21:00,17.3,28,500,37,7.4
+2026-11-03,Tuesday,16,No,Post Mid-Term,,Morning,08:00-12:00,15.7,27,500,21,4.2
+2026-11-03,Tuesday,16,No,Post Mid-Term,,Afternoon,12:00-16:00,18.6,27,500,36,7.2
+2026-11-03,Tuesday,16,No,Post Mid-Term,,Evening,16:00-21:00,18.9,27,500,27,5.4
+2026-11-04,Wednesday,16,No,Post Mid-Term,,Morning,08:00-12:00,17.9,26,500,41,8.2
+2026-11-04,Wednesday,16,No,Post Mid-Term,,Afternoon,12:00-16:00,17.3,26,500,28,5.6
+2026-11-04,Wednesday,16,No,Post Mid-Term,,Evening,16:00-21:00,14.4,26,500,46,9.2
+2026-11-05,Thursday,16,No,Post Mid-Term,,Morning,08:00-12:00,16.7,25,500,24,4.8
+2026-11-05,Thursday,16,No,Post Mid-Term,,Afternoon,12:00-16:00,17.1,25,500,48,9.6
+2026-11-05,Thursday,16,No,Post Mid-Term,,Evening,16:00-21:00,15.4,25,500,55,11.0
+2026-11-06,Friday,16,No,Post Mid-Term,,Morning,08:00-12:00,17.9,24,500,28,5.6
+2026-11-06,Friday,16,No,Post Mid-Term,,Afternoon,12:00-16:00,17.6,24,500,23,4.6
+2026-11-06,Friday,16,No,Post Mid-Term,,Evening,16:00-21:00,16.7,24,500,51,10.2
+2026-11-07,Saturday,16,Yes,Post Mid-Term,,Morning,08:00-12:00,17.1,23,500,5,1.0
+2026-11-07,Saturday,16,Yes,Post Mid-Term,,Afternoon,12:00-16:00,16.6,23,500,16,3.2
+2026-11-07,Saturday,16,Yes,Post Mid-Term,,Evening,16:00-21:00,14.1,23,500,30,6.0
+2026-11-08,Sunday,16,Yes,Post Mid-Term,,Morning,08:00-12:00,17.9,22,500,5,1.0
+2026-11-08,Sunday,16,Yes,Post Mid-Term,,Afternoon,12:00-16:00,12.4,22,500,20,4.0
+2026-11-08,Sunday,16,Yes,Post Mid-Term,,Evening,16:00-21:00,17.5,22,500,38,7.6
+2026-11-09,Monday,17,No,Mid-Term Break,Mid-Term Break,Morning,08:00-12:00,14.5,21,500,5,1.0
+2026-11-09,Monday,17,No,Mid-Term Break,Mid-Term Break,Afternoon,12:00-16:00,17.5,21,500,20,4.0
+2026-11-09,Monday,17,No,Mid-Term Break,Mid-Term Break,Evening,16:00-21:00,17.7,21,500,38,7.6
+2026-11-10,Tuesday,17,No,Mid-Term Break,Mid-Term Break,Morning,08:00-12:00,16.5,20,500,13,2.6
+2026-11-10,Tuesday,17,No,Mid-Term Break,Mid-Term Break,Afternoon,12:00-16:00,17.9,20,500,20,4.0
+2026-11-10,Tuesday,17,No,Mid-Term Break,Mid-Term Break,Evening,16:00-21:00,15.8,20,500,28,5.6
+2026-11-11,Wednesday,17,No,Mid-Term Break,Mid-Term Break,Morning,08:00-12:00,15.8,19,500,5,1.0
+2026-11-11,Wednesday,17,No,Mid-Term Break,Mid-Term Break,Afternoon,12:00-16:00,19.3,19,500,20,4.0
+2026-11-11,Wednesday,17,No,Mid-Term Break,Mid-Term Break,Evening,16:00-21:00,15.9,19,500,13,2.6
+2026-11-12,Thursday,17,No,Mid-Term Break,Mid-Term Break,Morning,08:00-12:00,16.1,18,500,12,2.4
+2026-11-12,Thursday,17,No,Mid-Term Break,Mid-Term Break,Afternoon,12:00-16:00,12.5,18,500,22,4.4
+2026-11-12,Thursday,17,No,Mid-Term Break,Mid-Term Break,Evening,16:00-21:00,15.1,18,500,9,1.8
+2026-11-13,Friday,17,No,Mid-Term Break,Mid-Term Break,Morning,08:00-12:00,14.7,17,500,5,1.0
+2026-11-13,Friday,17,No,Mid-Term Break,Mid-Term Break,Afternoon,12:00-16:00,16.0,17,500,5,1.0
+2026-11-13,Friday,17,No,Mid-Term Break,Mid-Term Break,Evening,16:00-21:00,15.9,17,500,27,5.4
+2026-11-14,Saturday,17,Yes,Regular Classes,Diwali,Morning,08:00-12:00,16.2,16,500,7,1.4
+2026-11-14,Saturday,17,Yes,Regular Classes,Diwali,Afternoon,12:00-16:00,14.5,16,500,32,6.4
+2026-11-14,Saturday,17,Yes,Regular Classes,Diwali,Evening,16:00-21:00,17.3,16,500,21,4.2
+2026-11-15,Sunday,17,Yes,Regular Classes,,Morning,08:00-12:00,17.3,15,500,14,2.8
+2026-11-15,Sunday,17,Yes,Regular Classes,,Afternoon,12:00-16:00,17.4,15,500,23,4.6
+2026-11-15,Sunday,17,Yes,Regular Classes,,Evening,16:00-21:00,16.1,15,500,20,4.0
+2026-11-16,Monday,18,No,Quiz Week,Quiz Week,Morning,08:00-12:00,13.8,14,500,26,5.2
+2026-11-16,Monday,18,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,17.2,14,500,25,5.0
+2026-11-16,Monday,18,No,Quiz Week,Quiz Week,Evening,16:00-21:00,14.2,14,500,47,9.4
+2026-11-17,Tuesday,18,No,Quiz Week,Quiz Week,Morning,08:00-12:00,17.9,13,500,27,5.4
+2026-11-17,Tuesday,18,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,13.2,13,500,18,3.6
+2026-11-17,Tuesday,18,No,Quiz Week,Quiz Week,Evening,16:00-21:00,18.5,13,500,42,8.4
+2026-11-18,Wednesday,18,No,Quiz Week,Quiz Week,Morning,08:00-12:00,17.1,12,500,30,6.0
+2026-11-18,Wednesday,18,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,13.7,12,500,29,5.8
+2026-11-18,Wednesday,18,No,Quiz Week,Quiz Week,Evening,16:00-21:00,15.8,12,500,54,10.8
+2026-11-19,Thursday,18,No,Quiz Week,Quiz Week,Morning,08:00-12:00,15.3,11,500,33,6.6
+2026-11-19,Thursday,18,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,15.9,11,500,41,8.2
+2026-11-19,Thursday,18,No,Quiz Week,Quiz Week,Evening,16:00-21:00,17.1,11,500,57,11.4
+2026-11-20,Friday,18,No,Quiz Week,Quiz Week,Morning,08:00-12:00,11.4,10,500,13,2.6
+2026-11-20,Friday,18,No,Quiz Week,Quiz Week,Afternoon,12:00-16:00,17.6,10,500,48,9.6
+2026-11-20,Friday,18,No,Quiz Week,Quiz Week,Evening,16:00-21:00,12.1,10,500,41,8.2
+2026-11-21,Saturday,18,Yes,Before End-Sem,,Morning,08:00-12:00,17.0,9,500,33,6.6
+2026-11-21,Saturday,18,Yes,Before End-Sem,,Afternoon,12:00-16:00,16.3,9,500,61,12.2
+2026-11-21,Saturday,18,Yes,Before End-Sem,,Evening,16:00-21:00,13.7,9,500,55,11.0
+2026-11-22,Sunday,18,Yes,Before End-Sem,,Morning,08:00-12:00,14.7,8,500,32,6.4
+2026-11-22,Sunday,18,Yes,Before End-Sem,,Afternoon,12:00-16:00,18.9,8,500,36,7.2
+2026-11-22,Sunday,18,Yes,Before End-Sem,,Evening,16:00-21:00,17.3,8,500,74,14.8
+2026-11-23,Monday,19,No,Before End-Sem,,Morning,08:00-12:00,16.6,7,500,33,6.6
+2026-11-23,Monday,19,No,Before End-Sem,,Afternoon,12:00-16:00,15.9,7,500,64,12.8
+2026-11-23,Monday,19,No,Before End-Sem,,Evening,16:00-21:00,16.2,7,500,86,17.2
+2026-11-24,Tuesday,19,No,Before End-Sem,Guru Nanak's Birthday,Morning,08:00-12:00,16.1,6,500,48,9.6
+2026-11-24,Tuesday,19,No,Before End-Sem,Guru Nanak's Birthday,Afternoon,12:00-16:00,11.7,6,500,61,12.2
+2026-11-24,Tuesday,19,No,Before End-Sem,Guru Nanak's Birthday,Evening,16:00-21:00,14.0,6,500,75,15.0
+2026-11-25,Wednesday,19,No,Before End-Sem,,Morning,08:00-12:00,17.9,5,500,30,6.0
+2026-11-25,Wednesday,19,No,Before End-Sem,,Afternoon,12:00-16:00,17.3,5,500,74,14.8
+2026-11-25,Wednesday,19,No,Before End-Sem,,Evening,16:00-21:00,17.3,5,500,77,15.4
+2026-11-26,Thursday,19,No,Before End-Sem,,Morning,08:00-12:00,15.1,4,500,42,8.4
+2026-11-26,Thursday,19,No,Before End-Sem,,Afternoon,12:00-16:00,15.4,4,500,48,9.6
+2026-11-26,Thursday,19,No,Before End-Sem,,Evening,16:00-21:00,12.4,4,500,75,15.0
+2026-11-27,Friday,19,No,Before End-Sem,Last Day of Classes,Morning,08:00-12:00,14.4,3,500,41,8.2
+2026-11-27,Friday,19,No,Before End-Sem,Last Day of Classes,Afternoon,12:00-16:00,16.2,3,500,74,14.8
+2026-11-27,Friday,19,No,Before End-Sem,Last Day of Classes,Evening,16:00-21:00,15.0,3,500,75,15.0
+2026-11-28,Saturday,19,Yes,Before End-Sem,,Morning,08:00-12:00,14.1,2,500,33,6.6
+2026-11-28,Saturday,19,Yes,Before End-Sem,,Afternoon,12:00-16:00,14.2,2,500,35,7.0
+2026-11-28,Saturday,19,Yes,Before End-Sem,,Evening,16:00-21:00,12.2,2,500,51,10.2
+2026-11-29,Sunday,19,Yes,Before End-Sem,,Morning,08:00-12:00,15.0,1,500,37,7.4
+2026-11-29,Sunday,19,Yes,Before End-Sem,,Afternoon,12:00-16:00,14.1,1,500,29,5.8
+2026-11-29,Sunday,19,Yes,Before End-Sem,,Evening,16:00-21:00,16.2,1,500,67,13.4
+2026-11-30,Monday,20,No,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,14.3,0,500,41,8.2
+2026-11-30,Monday,20,No,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,12.2,0,500,36,7.2
+2026-11-30,Monday,20,No,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,14.9,0,500,59,11.8
+2026-12-01,Tuesday,20,No,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,16.0,13,500,43,8.6
+2026-12-01,Tuesday,20,No,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,11.8,13,500,42,8.4
+2026-12-01,Tuesday,20,No,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,14.4,13,500,53,10.6
+2026-12-02,Wednesday,20,No,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,13.0,12,500,29,5.8
+2026-12-02,Wednesday,20,No,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,13.1,12,500,46,9.2
+2026-12-02,Wednesday,20,No,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,14.6,12,500,50,10.0
+2026-12-03,Thursday,20,No,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,14.4,11,500,28,5.6
+2026-12-03,Thursday,20,No,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,11.9,11,500,46,9.2
+2026-12-03,Thursday,20,No,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,16.6,11,500,52,10.4
+2026-12-04,Friday,20,No,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,10.2,10,500,21,4.2
+2026-12-04,Friday,20,No,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,14.1,10,500,27,5.4
+2026-12-04,Friday,20,No,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,13.8,10,500,56,11.2
+2026-12-05,Saturday,20,Yes,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,10.0,9,500,35,7.0
+2026-12-05,Saturday,20,Yes,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,16.8,9,500,38,7.6
+2026-12-05,Saturday,20,Yes,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,13.3,9,500,33,6.6
+2026-12-06,Sunday,20,Yes,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,12.4,8,500,18,3.6
+2026-12-06,Sunday,20,Yes,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,16.6,8,500,31,6.2
+2026-12-06,Sunday,20,Yes,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,13.4,8,500,60,12.0
+2026-12-07,Monday,21,No,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,14.1,7,500,48,9.6
+2026-12-07,Monday,21,No,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,13.8,7,500,59,11.8
+2026-12-07,Monday,21,No,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,14.7,7,500,57,11.4
+2026-12-08,Tuesday,21,No,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,15.5,6,500,60,12.0
+2026-12-08,Tuesday,21,No,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,15.7,6,500,37,7.4
+2026-12-08,Tuesday,21,No,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,13.1,6,500,53,10.6
+2026-12-09,Wednesday,21,No,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,14.1,5,500,39,7.8
+2026-12-09,Wednesday,21,No,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,14.0,5,500,46,9.2
+2026-12-09,Wednesday,21,No,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,14.8,5,500,59,11.8
+2026-12-10,Thursday,21,No,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,15.2,4,500,14,2.8
+2026-12-10,Thursday,21,No,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,11.4,4,500,35,7.0
+2026-12-10,Thursday,21,No,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,14.2,4,500,55,11.0
+2026-12-11,Friday,21,No,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,15.5,3,500,25,5.0
+2026-12-11,Friday,21,No,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,13.3,3,500,32,6.4
+2026-12-11,Friday,21,No,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,13.9,3,500,51,10.2
+2026-12-12,Saturday,21,Yes,End-Sem Exam,End-Sem Exams,Morning,08:00-12:00,12.2,2,500,27,5.4
+2026-12-12,Saturday,21,Yes,End-Sem Exam,End-Sem Exams,Afternoon,12:00-16:00,14.1,2,500,40,8.0
+2026-12-12,Saturday,21,Yes,End-Sem Exam,End-Sem Exams,Evening,16:00-21:00,10.5,2,500,27,5.4
+2026-12-13,Sunday,21,Yes,Post Exam,,Morning,08:00-12:00,13.6,1,500,7,1.4
+2026-12-13,Sunday,21,Yes,Post Exam,,Afternoon,12:00-16:00,13.9,1,500,10,2.0
+2026-12-13,Sunday,21,Yes,Post Exam,,Evening,16:00-21:00,15.7,1,500,16,3.2
+2026-12-14,Monday,22,No,Practical Exam,End-Sem Practical Exams,Morning,08:00-12:00,11.9,0,500,13,2.6
+2026-12-14,Monday,22,No,Practical Exam,End-Sem Practical Exams,Afternoon,12:00-16:00,14.5,0,500,22,4.4
+2026-12-14,Monday,22,No,Practical Exam,End-Sem Practical Exams,Evening,16:00-21:00,13.2,0,500,52,10.4
+2026-12-15,Tuesday,22,No,Practical Exam,End-Sem Practical Exams,Morning,08:00-12:00,10.9,,500,5,1.0
+2026-12-15,Tuesday,22,No,Practical Exam,End-Sem Practical Exams,Afternoon,12:00-16:00,13.0,,500,25,5.0
+2026-12-15,Tuesday,22,No,Practical Exam,End-Sem Practical Exams,Evening,16:00-21:00,14.1,,500,38,7.6
+2026-12-16,Wednesday,22,No,Practical Exam,End-Sem Practical Exams,Morning,08:00-12:00,15.9,,500,20,4.0
+2026-12-16,Wednesday,22,No,Practical Exam,End-Sem Practical Exams,Afternoon,12:00-16:00,12.4,,500,26,5.2
+2026-12-16,Wednesday,22,No,Practical Exam,End-Sem Practical Exams,Evening,16:00-21:00,11.2,,500,46,9.2
+2026-12-17,Thursday,22,No,Practical Exam,End-Sem Practical Exams,Morning,08:00-12:00,14.2,,500,27,5.4
+2026-12-17,Thursday,22,No,Practical Exam,End-Sem Practical Exams,Afternoon,12:00-16:00,16.9,,500,31,6.2
+2026-12-17,Thursday,22,No,Practical Exam,End-Sem Practical Exams,Evening,16:00-21:00,17.7,,500,36,7.2
+2026-12-18,Friday,22,No,Practical Exam,End-Sem Practical Exams,Morning,08:00-12:00,11.7,,500,21,4.2
+2026-12-18,Friday,22,No,Practical Exam,End-Sem Practical Exams,Afternoon,12:00-16:00,12.1,,500,33,6.6
+2026-12-18,Friday,22,No,Practical Exam,End-Sem Practical Exams,Evening,16:00-21:00,14.7,,500,35,7.0
+2026-12-19,Saturday,22,Yes,Post Exam,,Morning,08:00-12:00,12.9,,500,13,2.6
+2026-12-19,Saturday,22,Yes,Post Exam,,Afternoon,12:00-16:00,16.1,,500,20,4.0
+2026-12-19,Saturday,22,Yes,Post Exam,,Evening,16:00-21:00,15.0,,500,27,5.4
